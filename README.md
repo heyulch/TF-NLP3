@@ -200,8 +200,6 @@ python -m uvicorn nlp3_app.api:app --host 127.0.0.1 --port 8000
 
 En el chat se puede introducir un tema como «Clasificación de imágenes mediante aprendizaje automático» y especificar, opcionalmente, la carrera, duración del proyecto, recursos disponibles, restricciones y nivel de programación.
 
-## Arquitectura del sistema
-
 ![chat](docs/images/chat.jpg)
 
 El panel administrativo permite consultar métricas recientes, eventos de auditoría y controlar la carga y descarga de modelos. La primera consulta puede presentar una latencia superior debido a la inicialización de los componentes.
