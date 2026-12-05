@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimension": 384,
+  "total": 2,
+  "fecha_utc": "2026-12-04T22:35:14+00:00",
+  "documentos": {
+    "publicacion:test00000002": {
+      "faiss_id": 5963063156298765347,
+      "hash_texto": "a8ad825c2366c464f5158e298008adb9e502241f5497fc7799f94570b6c080c8"
+    },
+    "tesis:test00000003": {
+      "faiss_id": 7038635938530796546,
+      "hash_texto": "04c1539282034dc68708cd6af570102c4d65376bd78e34e75732d069481dbe56"
+    }
+  }
+}

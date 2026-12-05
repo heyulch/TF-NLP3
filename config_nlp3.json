@@ -1,0 +1,22 @@
+{
+  "modelo_llm": "qwen2.5:7b",
+  "ollama_url": "http://127.0.0.1:11434/v1",
+  "corpus": "rag_data/documentos_rag.jsonl",
+  "indice": "rag_data/indice",
+  "base_datos": "catalogo_cris/nlp3_catalogo.sqlite3",
+  "dispositivo_rag": "cpu",
+  "candidatos_rerank": 15,
+  "resultados_preagrupacion": 8,
+  "max_fuentes_contexto": 5,
+  "similitud_agrupacion": 0.90,
+  "solapamiento_lexico": 0.45,
+  "max_propuestas": 2,
+  "max_tokens_agente1": 1200,
+  "max_tokens_agente2": 1600,
+  "temperatura": 0.2,
+  "timeout_llm_s": 180,
+  "max_body_bytes": 8192,
+  "peticiones_por_minuto": 6,
+  "archivo_auditoria": "logs/nlp3_auditoria.jsonl",
+  "log_level": "INFO"
+}

@@ -1,0 +1,14 @@
+# Recuperación documental y modelos neuronales
+numpy>=1.26,<3
+faiss-cpu>=1.10
+sentence-transformers>=3.0
+rank-bm25>=0.2.2,<1
+
+# API y servidor web
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2.8,<3
+httpx>=0.27,<1
+
+# Pruebas automatizadas
+pytest>=8,<10
